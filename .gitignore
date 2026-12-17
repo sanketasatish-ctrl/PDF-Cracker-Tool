@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Test PDF files
+sample_protected.pdf
+unlocked.pdf
+fake.pdf
+
+# Environment files
+.env
