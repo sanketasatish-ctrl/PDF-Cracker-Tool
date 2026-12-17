@@ -1,7 +1,8 @@
 # PDF Password Verification Tool
 
-A Python-based command-line application that verifies user-provided passwords for password-protected PDF files and creates unlocked PDF copies.
+A Python-based command-line application designed to verify user-provided passwords for password-protected PDF documents and generate unlocked copies using the `pikepdf` library.
 
+This project demonstrates practical Python programming concepts, PDF file handling, secure password input, command-line argument parsing, and exception handling.
 ## Features
 
 - Verify passwords for protected PDF files.
@@ -26,7 +27,7 @@ A Python-based command-line application that verifies user-provided passwords fo
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/sanketasatish-ctrl/PDF-Cracker-Tool.git
 ```
 
 Navigate to the project directory:
@@ -38,7 +39,7 @@ cd "PDF Cracker Tool"
 Install the required dependency:
 
 ```bash
-python -m pip install pikepdf
+python -m pip install -r requirements.txt
 ```
 
 ## Usage
@@ -70,6 +71,7 @@ PDF Cracker Tool/
 │
 ├── pdf_cracker.py
 ├── create_sample.py
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
@@ -88,6 +90,11 @@ PDF Cracker Tool/
 This project is intended for authorized PDF password verification and testing.
 
 Only use it with PDF files that you own or have explicit permission to access.
+
+## Screenshots
+
+Screenshots demonstrating successful PDF password verification, incorrect password handling, and PDF file validation will be added here.
+
 
 ## Author
 
