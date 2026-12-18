@@ -93,8 +93,17 @@ Only use it with PDF files that you own or have explicit permission to access.
 
 ## Screenshots
 
-Screenshots demonstrating successful PDF password verification, incorrect password handling, and PDF file validation will be added here.
+### 1. Successful PDF Password Verification
 
+![Successful Verification](screenshots/successful-verification.png)
+
+### 2. Incorrect Password Handling
+
+![Incorrect Password](screenshots/incorrect-password.png)
+
+### 3. Missing PDF File Validation
+
+![Missing File Validation](screenshots/missing-file-validation.png)
 
 ## Author
 
